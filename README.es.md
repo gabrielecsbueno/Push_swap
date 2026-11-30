@@ -1,13 +1,41 @@
-# **Push_Swap**
+<div align="center">
+
+# 🔀 Push_Swap
+
+### **push_swap** es un proyecto de algoritmo de ordenamiento. El objetivo es ordenar una pila de números enteros usando únicamente un conjunto restringido de operaciones, con el menor número de movimientos posible.
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=c" height="48" alt="C">
+
+![Operaciones](https://img.shields.io/badge/operaciones-11-brightgreen?style=flat-square)
+![Algoritmo](https://img.shields.io/badge/algoritmo-Radix_Sort-blue?style=flat-square)
+![Flags](https://img.shields.io/badge/cc-Wall_Wextra_Werror-A42E2B?style=flat-square)
+![Plataforma](https://img.shields.io/badge/plataforma-Linux_%C2%B7_macOS-lightgrey?style=flat-square&logo=linux&logoColor=white)
+
+
+[Português](README.pt.md) · [English](README.md) · **Español**
+
+</div>
+
+---
+
+## 📌 Descripción
 
 **push_swap** es un proyecto de algoritmo de ordenamiento. El objetivo es ordenar una pila de números enteros usando únicamente un conjunto restringido de operaciones, con el menor número de movimientos posible.
 
 El programa recibe una lista de enteros como argumento y necesita ordenarlos utilizando únicamente dos pilas, `a` y `b`, y un conjunto de instrucciones predeterminadas para manipular ambas pilas, imprimiendo en la salida estándar la secuencia de operaciones necesaria en orden ascendente en la pila `a`.
 
-## Operaciones disponibles
+**Lenguaje:** C
+
+---
+
+## 🎮 Operaciones disponibles
+
+<div align="center">
 
 | Operación | Descripción |
-|-----------|-------------|
+|:---------:|-------------|
 | `sa` | Intercambia los dos primeros elementos de la pila `a` |
 | `sb` | Intercambia los dos primeros elementos de la pila `b` |
 | `ss` | `sa` y `sb` al mismo tiempo |
@@ -20,20 +48,26 @@ El programa recibe una lista de enteros como argumento y necesita ordenarlos uti
 | `rrb` | Rotación inversa de la pila `b` |
 | `rrr` | `rra` y `rrb` al mismo tiempo |
 
-## Estrategia de ordenamiento
+</div>
+
+---
+
+## 🧠 Estrategia de ordenamiento
 
 - **2-5 elementos**: algoritmos específicos y optimizados para cada tamaño
 - **6+ elementos**: Radix Sort adaptado para pilas, operando bit a bit sobre los ranks (índices) de los números
 
 ---
 
-## Compilación
+## 💻 Compilación
 
 ```bash
 make
 ```
 
-## Ejecución
+---
+
+## 🚀 Ejecución
 
 ```bash
 # Con argumentos separados
@@ -43,20 +77,25 @@ make
 ./push_swap "4 2 7 1 3"
 ```
 
-## Verificación (con checker)
+---
+
+## ✅ Verificación (con checker)
 
 ```bash
 ARG="4 2 7 1 3"; ./push_swap $ARG | ./checker_Mac $ARG
 ```
+
 Retorna OK si la lista fue ordenada, de lo contrario retorna KO.
 
 ```bash
 ARG="4 67 3 87 23"; ./push_swap $ARG | wc -l
 ```
+
 Retorna la cantidad de manipulaciones ejecutadas.
 
+---
 
-## Error
+## ⚠️ Error
 
 Si no se especifica ningún parámetro, el programa no muestra nada y regresa al prompt.
 Sin embargo, el programa imprime `Error` en caso de:
@@ -85,7 +124,9 @@ Sin embargo, el programa imprime `Error` en caso de:
 ./push_swap "5 90 37" -13 445 "-39 145 390" 0
 ```
 
-## Limpieza
+---
+
+## 🧹 Limpieza
 
 ```bash
 make clean   # elimina los objetos compilados
@@ -93,9 +134,11 @@ make fclean  # elimina los objetos y el ejecutable
 make re      # recompila todo
 ```
 
-## Estructura del proyecto
+---
 
-```
+## 🏗️ Estructura del proyecto
+
+```bash
 push_swap/
 ├── includes/
 │   └── includes.h
@@ -124,9 +167,17 @@ push_swap/
 
 ---
 
-### Referencias
+## 📚 Referencias
 
 - [Tester push_swap](https://github.com/LeoFu9487/push_swap_tester) — herramienta para probar las operaciones
 - [Artículo: Radix Sort](https://en.wikipedia.org/wiki/Radix_sort) — explicación del algoritmo base utilizado
 - [Video: Radix Sort](https://youtu.be/W_euZjKoHkM?si=fVn5uNJa7wr7UkGJ) — explicación del algoritmo base utilizado
 - 42 Docs — push_swap subject
+
+---
+
+<div align="center">
+
+![42](https://img.shields.io/badge/42-push__swap-000000?style=for-the-badge&logo=42&logoColor=white)
+
+</div>
